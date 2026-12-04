@@ -1,3 +1,15 @@
+# Sistema simples de vendas
+
+Aplicação para cadastro de clientes, produtos e vendas, com SQLite e templates Blade.
+
+## Como explorar o projeto
+
+O manifesto usa Laravel 5.2 e declara PHP a partir de 5.5.9. Escolha um ambiente compatível com as dependências travadas em `composer.lock`.
+
+A configuração de exemplo está em `.env.example`. Consulte `database/` para preparar o banco antes de iniciar a aplicação com Artisan.
+
+## Documentação original
+
 Este projeto é um sistema simples de cadastro de clientes, produtos e vendas.
 
 O objetivo deste projeto é mostrar minhas habilidades no desenvolvimento de sistemas web utilizando Laravel, banco de dados sqlite, template blade e javascript.
